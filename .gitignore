@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+venv/
+.venv/
+checkpoints/
+results/
+logs/
+plots/
+baselines/*/
+!baselines/README.md
